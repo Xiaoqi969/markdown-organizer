@@ -1,0 +1,32 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Skill packaging output
+*.skill
+
+# Temporary test fixtures / build output
+_temp/
+dist/
+build/
+tests/fixtures/
+
+# Test runner caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Project-local agent data (must not ship with the skill)
+.workbuddy/
+
+# Editor / OS noise
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local-only (never commit)
+.workbuddy/

@@ -63,7 +63,7 @@ python -B scripts/check_local_links.py <根目录> --dialect gfm --format text
 python -B scripts/inventory_markdown.py <根目录> --format json > report.json
 ```
 
-加 `-B` 或设置 `PYTHONDONTWRITEBYTECODE=1`，避免在脚本目录生成 `__pycache__`。
+加 `-B` 或设置 `PYTHONDONTWRITEBYTECODE=1`，避免在脚本目录生成 `__pycache__`。被外部工具以 `import` 或 `python -m` 加载时仍会生成缓存，属正常现象，可随时删除。
 
 ### 常用参数
 

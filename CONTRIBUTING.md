@@ -14,7 +14,7 @@ python -B tests/run_tests.py <临时目录>/root
 
 ## 几条硬约束
 
-- 两个脚本必须保持只读、不联网、不写盘；新增功能不得破坏这三条。
+- 两个脚本必须保持只读、不联网、不写报告或临时产物；新增功能不得破坏这三条。
 - 路径安全用文件标识（`st_dev` / `st_ino`）判定，不要用字符串前缀比较。
 - 新增链接状态要同步更新 `scripts/check_local_links.py` 的 `SEVERITY` 映射、
   `references/link-validation.md` 的状态表，并在夹具中加对应用例。
